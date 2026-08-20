@@ -1,0 +1,8 @@
+{
+  "name": "Remix جمعية النجاح للتربية والثقافة والتخييم",
+  "description": "تطبيق إدارة جمعية النجاح للتربية والثقافة والتخييم (A.R.E.C.C) - تدبير الأنشطة، المخيمات، الأعضاء، طلبات التسجيل، التقارير والتواصل",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
